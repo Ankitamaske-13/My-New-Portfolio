@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect | Ankita Maske</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[#020617] text-slate-300  font-['Plus_Jakarta_Sans']">
+
+    <nav class="p-8 fixed top-0 w-full z-50 flex justify-between items-center">
+        <a href="index.html">
+            <button
+                class="absolute top-10 left-10 px-6 py-2 rounded-full text-xs font-bold text-cyan-400 border border-cyan-400 hover:text-white hover:bg-cyan-400 hover:shadow-[0_0_15px_rgba(34,211,238,0.7)] transition-all duration-300">
+                ← Back to Home
+            </button>
+        </a>
+        <div class="text-[10px] font-mono text-slate-500 uppercase tracking-widest">Status: <span
+                class="text-green-500 animate-pulse">Online</span></div>
+    </nav>
+
+    <main class="min-h-screen flex items-center justify-center px-6 pt-20">
+        <div class="max-w-6xl w-full grid md:grid-cols-2 gap-12 items-center">
+
+            <div class="space-y-12">
+                <!-- Heading -->
+                <div class="space-y-4">
+                    <h1 class="text-6xl font-black text-white tracking-tighter">
+                        Let's <span class="gradient-text">Build Together.</span>
+                    </h1>
+
+                    <p class="text-slate-400 text-lg max-w-sm">
+                        I'm a <span class="text-white">Java Full Stack Developer</span> passionate about building
+                        scalable web applications.
+                        Open to internships, freelance work, and global collaborations.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <a href="mailto:maskeankita61@gmail.com"
+                        class="command-box glass-hero p-6 rounded-3xl border border-white/5 hover:border-cyan-400/50 transition-all group relative overflow-hidden">
+                        <div
+                            class="absolute -right-4 -top-4 text-6xl opacity-[0.03] group-hover:opacity-[0.08] transition-opacity font-black">
+                            @</div>
+                        <p class="text-[10px] font-mono text-cyan-400 uppercase tracking-widest">Execute: Mail</p>
+                        <p
+                            class="text-sm font-bold text-white mt-2 group-hover:translate-x-2 transition-transform italic">
+                            maskeankita61@gmail.com</p>
+                    </a>
+
+                    <a href="https://linkedin.com"
+                        class="command-box glass-hero p-6 rounded-3xl border border-white/5 hover:border-purple-400/50 transition-all group relative overflow-hidden">
+                        <div
+                            class="absolute -right-4 -top-4 text-6xl opacity-[0.03] group-hover:opacity-[0.08] transition-opacity font-black">
+                            in</div>
+                        <p class="text-[10px] font-mono text-purple-400 uppercase tracking-widest">Execute: LinkedIn</p>
+                        <p
+                            class="text-sm font-bold text-white mt-2 group-hover:translate-x-2 transition-transform italic">
+                            ankitamaske</p>
+                    </a>
+                    <a href="https://github.com"
+                        class="command-box glass-hero p-6 rounded-3xl border border-white/5 hover:border-purple-400/50 transition-all group relative overflow-hidden">
+                        <div
+                            class="absolute -right-4 -top-4 text-6xl opacity-[0.03] group-hover:opacity-[0.08] transition-opacity font-black">
+                            in</div>
+                        <p class="text-[10px] font-mono text-purple-400 uppercase tracking-widest">Execute: Github</p>
+                        <p
+                            class="text-sm font-bold text-white mt-2 group-hover:translate-x-2 transition-transform italic">
+                            Ankitamaske-13</p>
+                    </a>
+                    <a href="assests/Final_Resume.pdf"
+                        class="command-box glass-hero p-6 rounded-3xl border border-white/5 hover:border-purple-400/50 transition-all group relative overflow-hidden">
+                        <div
+                            class="absolute -right-4 -top-4 text-6xl opacity-[0.03] group-hover:opacity-[0.08] transition-opacity font-black">
+                            in</div>
+                        <p class="text-[10px] font-mono text-purple-400 uppercase tracking-widest">Execute: Resume</p>
+                        <p
+                            class="text-sm font-bold text-white mt-2 group-hover:translate-x-2 transition-transform italic">
+                            ankita's CV</p>
+                    </a>
+                </div>
+
+            </div>
+
+           <form action="https://formspree.io/f/mlgopyeo" method="POST">
+                <div class="glass-hero p-1 rounded-[2.5rem] border border-white/10 relative">
+                    <div class="bg-[#0f172a]/80 backdrop-blur-2xl p-8 md:p-12 rounded-[2.5rem] space-y-8">
+                        <div class="space-y-6">
+
+                            <div class="group relative">
+                                <label
+                                    class="text-[10px] font-mono text-slate-500 uppercase tracking-widest mb-2 block">Identity
+                                    / Name</label>
+                                <input type="text" name="name" placeholder="Who are you?" required
+                                    class="w-full bg-transparent border-b border-white/10 py-3 focus:outline-none focus:border-cyan-400 text-white transition-all placeholder:text-slate-700">
+                            </div>
+                            <div class="group relative">
+                                <label
+                                    class="text-[10px] font-mono text-slate-500 uppercase tracking-widest mb-2 block">
+                                    Contact / Email
+                                </label>
+                                <input type="email" name="email" placeholder="Enter your email address" required
+                                    class="w-full bg-transparent border-b border-white/10 py-3 focus:outline-none focus:border-purple-400 text-white transition-all placeholder:text-slate-700">
+                            </div>
+
+                            <div class="group relative">
+                                <label
+                                    class="text-[10px] font-mono text-slate-500 uppercase tracking-widest mb-2 block">Protocol
+                                    / Subject</label>
+                                <select name="subject"
+                                    class="w-full bg-transparent border-b border-white/10 py-3 focus:outline-none focus:border-purple-400 text-white transition-all appearance-none cursor-pointer">
+                                    <option class="bg-slate-900">🚀 Collaboration Request</option>
+                                    <option class="bg-slate-900">💼 Job Opportunity</option>
+                                    <option class="bg-slate-900">🤝 Freelance Work</option>
+                                    <option class="bg-slate-900">👋 Just Saying Hii</option>
+                                </select>
+                            </div>
+
+                            <div class="group relative">
+                                <label
+                                    class="text-[10px] font-mono text-slate-500 uppercase tracking-widest mb-2 block">Transmission
+                                    / Message</label>
+                                <textarea name="message" rows="4" placeholder="Input message data..." required
+                                    class="w-full bg-transparent border-b border-white/10 py-3 focus:outline-none focus:border-cyan-400 text-white transition-all placeholder:text-slate-700 resize-none"></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full py-5 bg-gradient-to-r from-cyan-500 to-purple-500 text-black font-black rounded-2xl hover:scale-[1.02] active:scale-95 transition-all shadow-[0_0_30px_rgba(34,211,238,0.3)]">
+                            SEND MESSAGE TO ANKITA
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+    </main>
+    <section class="px-6 py-20">
+        <div class="max-w-6xl mx-auto">
+
+            <!-- Section Title -->
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black text-white">
+                    Why <span class="gradient-text">Work With Me?</span>
+                </h2>
+                <p class="text-slate-400 mt-3 text-sm">
+                    What makes me a strong candidate for your team 🚀
+                </p>
+            </div>
+
+            <!-- Cards -->
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <!-- Card 1 -->
+                <div
+                    class="glass-hero p-6 rounded-3xl border border-white/5 hover:border-cyan-400/40 transition-all group">
+                    <p class="text-3xl mb-3">💻</p>
+                    <h3 class="text-white font-bold text-lg mb-2">Full Stack Skills</h3>
+                    <p class="text-slate-400 text-sm">
+                        Strong knowledge in Java, Spring Boot, and frontend technologies to build complete scalable
+                        applications.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="glass-hero p-6 rounded-3xl border border-white/5 hover:border-purple-400/40 transition-all group">
+                    <p class="text-3xl mb-3">🚀</p>
+                    <h3 class="text-white font-bold text-lg mb-2">Project Experience</h3>
+                    <p class="text-slate-400 text-sm">
+                        Built real-world projects like POS system, portfolio, and delivery platforms with modern UI/UX.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="glass-hero p-6 rounded-3xl border border-white/5 hover:border-pink-400/40 transition-all group">
+                    <p class="text-3xl mb-3">🤝</p>
+                    <h3 class="text-white font-bold text-lg mb-2">Team Collaboration</h3>
+                    <p class="text-slate-400 text-sm">
+                        Experienced in working with teams, managing modules, and delivering clean and maintainable code.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

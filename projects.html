@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Vault | Ankita Maske</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[#030712] text-slate-200 overflow-x-hidden font-['Plus_Jakarta_Sans']">
+
+    <div class="fixed inset-0 z-[-1] opacity-30">
+        <div class="blob-1 absolute top-0 left-0 w-96 h-96 bg-cyan-600/20 blur-[120px]"></div>
+        <div class="blob-2 absolute bottom-0 right-0 w-96 h-96 bg-purple-600/20 blur-[120px]"></div>
+    </div>
+
+    <header class="pt-24 pb-12 text-center relative z-10">
+        <a href="index.html">
+            <button
+                class="absolute top-10 left-10 px-6 py-2 rounded-full text-xs font-bold text-cyan-400 border border-cyan-400 hover:text-white hover:bg-cyan-400 hover:shadow-[0_0_15px_rgba(34,211,238,0.7)] transition-all duration-300">
+                ← Back to Home
+            </button>
+        </a>
+        <h1 class="text-5xl font-black tracking-tighter text-white">Project <span class="gradient-text">Vault</span>
+        </h1>
+        <p class="text-slate-500 mt-4 font-mono text-xs uppercase tracking-[0.4em]">Integrated Solutions & Deployments
+        </p>
+
+        <div class="mt-12 flex justify-center gap-4 px-4">
+            <button
+                class="filter-btn active px-6 py-2 rounded-full border border-white/10 bg-white/5 text-xs font-bold hover:bg-white/10 transition-all"
+                data-filter="All">All
+                Projects</button>
+            <button
+                class="filter-btn px-6 py-2 rounded-full border border-white/10 bg-white/5 text-xs font-bold hover:bg-white/10 transition-all"
+                data-filter="Java / Spring">Java
+                / Spring</button>
+            <button
+                class="filter-btn px-6 py-2 rounded-full border border-white/10 bg-white/5 text-xs font-bold hover:bg-white/10 transition-all"
+                data-filter="Web Apps">Web
+                Apps</button>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="project-grid">
+
+
+        <div class="vault-card group relative h-[450px] rounded-[2.5rem] border border-white/10 overflow-hidden bg-white/[0.02] backdrop-blur-xl"
+            data-category="All Projects">
+
+            <div class="absolute inset-0 bg-gradient-to-br from-purple-500/10 via-transparent to-transparent"></div>
+
+            <div class="p-10 flex flex-col h-full justify-between relative z-10">
+
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="px-3 py-1 bg-purple-500/20 text-purple-400 text-[10px] font-bold rounded-lg border border-purple-500/30">
+                            Internship Project
+                        </span>
+                        <span class="text-white/20 text-xs font-mono">02</span>
+                    </div>
+
+                    <h3 class="text-3xl font-bold text-white leading-tight">
+                        POS Management System
+                    </h3>
+
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Developed a multi-tenant Point of Sale system with role-based access (Super Admin, Admin,
+                        Cashier) including billing, inventory tracking, and real-time sales reports using Java Spring
+                        Boot.
+                    </p>
+                </div>
+
+                <div class="space-y-6">
+
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-[10px] font-mono text-slate-500">#Html/CSS</span>
+                        <span class="text-[10px] font-mono text-slate-500">#Javascrpt</span>
+                        <span class="text-[10px] font-mono text-slate-500">#MS-SQL</span>
+                        <span class="text-[10px] font-mono text-slate-500">#DotNetCore</span>
+                    </div>
+
+
+                    <br>
+                    <a href="projects-details1.html">
+                        <button
+                            class="w-full py-4 rounded-2xl border border-white/20 text-white font-black text-sm group-hover:bg-white group-hover:text-black transition-all">
+                            Comming Soon
+                        </button>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="vault-card group relative h-[450px] rounded-[2.5rem] border border-white/10 overflow-hidden bg-white/[0.02] backdrop-blur-xl"
+            data-category="All Projects">
+            <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/10 via-transparent to-transparent"></div>
+            <div class="p-10 flex flex-col h-full justify-between relative z-10">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="px-3 py-1 bg-cyan-500/20 text-cyan-400 text-[10px] font-bold rounded-lg border border-cyan-500/30">On
+                            Production</span>
+                        <div class="flex gap-2">
+                            <div class="w-2 h-2 rounded-full bg-white/20"></div>
+                            <div class="w-2 h-2 rounded-full bg-white/20"></div>
+                        </div>
+                    </div>
+
+                    <h3 class="text-3xl font-bold text-white leading-tight">
+                        Mini-Porter+: Micro Delivery System
+                    </h3>
+
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        A community & campus-based micro-delivery platform that connects users with daily commuters for
+                        fast, low-cost, and eco-friendly item delivery using real-time tracking and smart matching.
+                    </p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-[10px] font-mono text-slate-500">#DotNetCore</span>
+                        <span class="text-[10px] font-mono text-slate-500">#MVC</span>
+                        <span class="text-[10px] font-mono text-slate-500">#GoogleMapsAPI</span>
+                        <span class="text-[10px] font-mono text-slate-500">#EF Core</span>
+                        <span class="text-[10px] font-mono text-slate-500">#MS-SQL</span>
+                    </div>
+                    <br>
+                    <a href="projects-details2.html">
+                        <button
+                            class="w-full py-4 rounded-2xl border border-white/20 text-white font-black text-sm group-hover:bg-white group-hover:text-black transition-all">
+                            Explore Platform
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="vault-card group relative h-[450px] rounded-[2.5rem] border border-white/10 overflow-hidden bg-white/[0.02] backdrop-blur-xl"
+            data-category="Web Apps">
+            <div class="absolute inset-0 bg-gradient-to-br from-yellow-500/10 via-transparent to-transparent"></div>
+
+            <div class="p-10 flex flex-col h-full justify-between relative z-10">
+
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="px-3 py-1 bg-yellow-500/20 text-yellow-400 text-[10px] font-bold rounded-lg border border-yellow-500/30">
+                            Personal Project
+                        </span>
+                        <span class="text-white/20 text-xs font-mono">01</span>
+                    </div>
+
+                    <h3 class="text-3xl font-bold text-white leading-tight">
+                        Personal Portfolio Website
+                    </h3>
+
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Designed and developed my first personal portfolio to showcase my skills, projects, and
+                        achievements with a modern UI and responsive design.
+                    </p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-[10px] font-mono text-slate-500">#HTML</span>
+                        <span class="text-[10px] font-mono text-slate-500">#CSS</span>
+                        <span class="text-[10px] font-mono text-slate-500">#JavaScript</span>
+                        <span class="text-[10px] font-mono text-slate-500">#Responsive</span>
+                    </div>
+
+                    <br>
+                    <a href="projects-details3.html">
+                        <button
+                            class="w-full py-4 rounded-2xl border border-white/20 text-white font-black text-sm group-hover:bg-white group-hover:text-black transition-all">
+                            View project
+                        </button>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="vault-card group relative h-[450px] rounded-[2.5rem] border border-white/10 overflow-hidden bg-white/[0.02] backdrop-blur-xl"
+            data-category="Java / Spring">
+            <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/10 via-transparent to-transparent"></div>
+            <div class="p-10 flex flex-col h-full justify-between relative z-10">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="px-3 py-1 bg-cyan-500/20 text-cyan-400 text-[10px] font-bold rounded-lg border border-cyan-500/30">
+                            Full Stack
+                        </span>
+                        <div class="flex gap-2">
+                            <div class="w-2 h-2 rounded-full bg-white/20"></div>
+                            <div class="w-2 h-2 rounded-full bg-white/20"></div>
+                        </div>
+                    </div>
+
+                    <h3 class="text-3xl font-bold text-white leading-tight">
+                        E-Commerce Website
+                    </h3>
+
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Developed a responsive multi-page e-commerce website for a client, featuring product listings,
+                        cart functionality, and secure checkout integration using Java Spring Boot.
+                    </p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-[10px] font-mono text-slate-500">#Java</span>
+                        <span class="text-[10px] font-mono text-slate-500">#SpringBoot</span>
+                        <span class="text-[10px] font-mono text-slate-500">#Ecommerce</span>
+                        <span class="text-[10px] font-mono text-slate-500">#Freelancing</span>
+                    </div>
+
+                    <br>
+                    <a href="projects-details4.html">
+                        <button
+                            class="w-full py-4 rounded-2xl border border-white/20 text-white font-black text-sm group-hover:bg-white group-hover:text-black transition-all">
+                            View project
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="vault-card group relative h-[450px] rounded-[2.5rem] border border-white/10 overflow-hidden bg-white/[0.02] backdrop-blur-xl"
+            data-category="Java / Spring">
+            <div class="absolute inset-0 bg-gradient-to-br from-purple-500/10 via-transparent to-transparent"></div>
+            <div class="p-10 flex flex-col h-full justify-between relative z-10">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="px-3 py-1 bg-purple-500/20 text-purple-400 text-[10px] font-bold rounded-lg border border-purple-500/30">
+                            Finance App</span>
+                        <span class="text-white/20 text-xs font-mono">02</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white leading-tight">
+                        Money Manager System
+                    </h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        A personal finance management system to track income, expenses, and savings with secure data
+                        handling and real-time insights using Java and Spring Boot.
+                    </p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-[10px] font-mono text-slate-500">#Java</span>
+                        <span class="text-[10px] font-mono text-slate-500">#Spring_Boot</span>
+                        <span class="text-[10px] font-mono text-slate-500">#MySQL</span>
+                        <span class="text-[10px] font-mono text-slate-500">#REST_API</span>
+                    </div>
+
+                    <br>
+                    <a href="projects-details5.html">
+                        <button
+                            class="w-full py-4 rounded-2xl border border-white/20 text-white font-black text-sm group-hover:bg-white group-hover:text-black transition-all">
+                            View project
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="vault-card group relative h-[450px] rounded-[2.5rem] border border-white/10 overflow-hidden bg-white/[0.02] backdrop-blur-xl"
+            data-category="Web Apps">
+            <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/10 via-transparent to-transparent"></div>
+            <div class="p-10 flex flex-col h-full justify-between relative z-10">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="px-3 py-1 bg-cyan-500/20 text-cyan-400 text-[10px] font-bold rounded-lg border border-cyan-500/30">
+                            Innovation Platform
+                        </span>
+                        <div class="flex gap-2">
+                            <div class="w-2 h-2 rounded-full bg-white/20"></div>
+                            <div class="w-2 h-2 rounded-full bg-white/20"></div>
+                        </div>
+                    </div>
+
+                    <h3 class="text-3xl font-bold text-white leading-tight">
+                        iCodeSpace
+                    </h3>
+
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Building a decentralized proof-of-skill platform where developers validate real-world skills
+                        through challenges.
+                        Features AI-based code verification, peer review system, and tamper-proof skill badges for
+                        trusted hiring and portfolio building.
+                    </p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-[10px] font-mono text-slate-500">#Html/CSS</span>
+                        <span class="text-[10px] font-mono text-slate-500">#Javascript</span>
+                        <span class="text-[10px] font-mono text-slate-500">#MySQL</span>
+                        <span class="text-[10px] font-mono text-slate-500">#DotNetCore</span>
+                    </div>
+
+                    <br>
+                    <a href="projects-details6.html">
+                        <button
+                            class="w-full py-4 rounded-2xl border border-white/20 text-white font-black text-sm group-hover:bg-white group-hover:text-black transition-all">
+                            View project
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <section class="w-full py-20 px-6 bg-[#0a0f1d]">
+
+        <!-- Heading -->
+        <div class="max-w-6xl mx-auto text-center mb-16">
+            <h2 class="text-4xl font-extrabold text-white tracking-tight">
+                ⚙️ Tech Stack
+            </h2>
+            <p class="text-slate-400 mt-4 text-sm">
+                Technologies I use to build full-stack applications
+            </p>
+        </div>
+
+        <!-- Grid -->
+        <div class="max-w-6xl mx-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+
+            <!-- Core Java -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-orange-400 transition-all text-center">
+                <div class="text-4xl mb-3">☕</div>
+                <h3 class="text-white font-bold text-sm">Core Java</h3>
+            </div>
+
+            <!-- Advanced Java -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-orange-300 transition-all text-center">
+                <div class="text-4xl mb-3">⚙️</div>
+                <h3 class="text-white font-bold text-sm">Advanced Java</h3>
+            </div>
+
+            <!-- JavaScript -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-yellow-400 transition-all text-center">
+                <div class="text-4xl mb-3">🟨</div>
+                <h3 class="text-white font-bold text-sm">JavaScript</h3>
+            </div>
+
+            <!-- React -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-cyan-400 transition-all text-center">
+                <div class="text-4xl mb-3">⚛️</div>
+                <h3 class="text-white font-bold text-sm">React.js</h3>
+            </div>
+
+            <!-- HTML -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-red-400 transition-all text-center">
+                <div class="text-4xl mb-3">📄</div>
+                <h3 class="text-white font-bold text-sm">HTML</h3>
+            </div>
+
+            <!-- CSS -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-blue-400 transition-all text-center">
+                <div class="text-4xl mb-3">🎨</div>
+                <h3 class="text-white font-bold text-sm">CSS</h3>
+            </div>
+
+            <!-- Bootstrap -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-purple-400 transition-all text-center">
+                <div class="text-4xl mb-3">🅱️</div>
+                <h3 class="text-white font-bold text-sm">Bootstrap</h3>
+            </div>
+
+            <!-- Spring Boot -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-green-400 transition-all text-center">
+                <div class="text-4xl mb-3">🌱</div>
+                <h3 class="text-white font-bold text-sm">Spring Boot (Learning)</h3>
+            </div>
+
+            <!-- .NET Core -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-indigo-400 transition-all text-center">
+                <div class="text-4xl mb-3">🟣</div>
+                <h3 class="text-white font-bold text-sm">.NET Core</h3>
+            </div>
+
+            <!-- MySQL -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-blue-300 transition-all text-center">
+                <div class="text-4xl mb-3">🗄️</div>
+                <h3 class="text-white font-bold text-sm">MySQL</h3>
+            </div>
+
+            <!-- Git -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-red-500 transition-all text-center">
+                <div class="text-4xl mb-3">🔧</div>
+                <h3 class="text-white font-bold text-sm">Git</h3>
+            </div>
+
+            <!-- GitHub -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-white transition-all text-center">
+                <div class="text-4xl mb-3">🐙</div>
+                <h3 class="text-white font-bold text-sm">GitHub</h3>
+            </div>
+
+            <!-- Postman -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-orange-500 transition-all text-center">
+                <div class="text-4xl mb-3">📬</div>
+                <h3 class="text-white font-bold text-sm">Postman</h3>
+            </div>
+
+            <!-- Eclipse -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-purple-500 transition-all text-center">
+                <div class="text-4xl mb-3">🌙</div>
+                <h3 class="text-white font-bold text-sm">Eclipse</h3>
+            </div>
+
+            <!-- VS Code -->
+            <div
+                class="group p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-blue-500 transition-all text-center">
+                <div class="text-4xl mb-3">💻</div>
+                <h3 class="text-white font-bold text-sm">VS Code</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
